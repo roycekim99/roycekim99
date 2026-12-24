@@ -1,20 +1,47 @@
-<h1 align="center">Hi 👋, I'm Royce.</h1>
-<h3 align="center">I code for fun</h3>
+<a href="https://roycekim.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Royce Kim. I usually have to try it myself." width="100%">
+  </picture>
+</a>
 
-- 🔭 I’m currently working on [my Personal Hub](https://github.com/roycekim99/personal-hub)
+Hi, I'm Royce. I'm a software engineer who ended up as a forward deployed lead for custom AV. I write the control system, the monitoring and the AI assistant around it, and then I make it work in the client's building.
 
-- 👨‍💻 All of my projects are available at [roycekim.com](https://roycekim.com)
+## What I build
 
-- 📝 I regularly write articles on [roycekim.com/blog](roycekim.com/blog)
+### An agent fleet
 
-- 📫 How to reach me **roycekim99@gmail.com**
+I run persistent AI agents and short-lived coding workers on my own machines, and I reach them from Discord and Telegram. Each coding worker gets its own git worktree, and its work goes through review and tests before it lands. [Observatory](https://roycekim.com/projects/observatory.html) is the control plane I built for it (Python and Flask), where I see what each agent is doing and approve the risky stuff. A task that fails its checks gets passed up to a stronger model. There is a [live demo](https://roycekim.com/observatory-demo/) with made-up data.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/rollin_roice" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rollin_roice" height="30" width="40" /></a>
-</p>
+### Engram
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+[Engram](https://roycekim.com/projects/engram.html) is the long-term memory for those agents. It's a self-hosted [Honcho](https://github.com/plastic-labs/honcho) server (by Plastic Labs) that I extended, with Postgres, pgvector and my own model gateway in front. A change to it goes to a staging copy with a restore test before it reaches production.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=roycekim99&" alt="roycekim99" /></p>
+### A job board with an MCP server
+
+My [job board](https://roycekim.com/projects/job-board.html) writes a tailored résumé for each posting. I built an MCP server on it with eight tools, so an outside AI agent can read the jobs, fetch the résumé and record what happened when it applied.
+
+### Control systems
+
+At Darim Systems I wrote [TCON](https://roycekim.com/projects/tcon.html), which runs the audio, video and cameras of four banquet halls from one place. It's Node.js, SQLite and MQTT with a Next.js dashboard and a Kotlin tablet app, and it talks to the Yamaha DM7 mixer, the video matrix and the RS-485 panels through drivers I wrote for them. I also wrote a Python app that moves three PTZ cameras to stored presets based on which of 25 microphones is live.
+
+### pylearn
+
+[pylearn](https://github.com/roycekim99/pylearn) is a Python course you run on your own computer, one small file at a time.
+
+## Writing
+
+- [How to set up a personal CI/CD pipeline using Gitea](https://roycekim.com/case-studies/hosting-my-own-code.html)
+- [Engram: how to use Claude with Honcho to save costs](https://roycekim.com/case-studies/better-memory-for-my-ai-agents.html)
+- [How to use Discord to interface your Claude Code](https://roycekim.com/case-studies/assistant-on-my-phone.html)
+- [Learning how Cloudflare works](https://roycekim.com/case-studies/websites-without-open-ports.html)
+
+[All case studies](https://roycekim.com/case-studies/) and [all projects](https://roycekim.com/projects/)
+
+## Tools I use
+
+Python, TypeScript, Node.js, Go, Kotlin, FastAPI, Flask, Next.js, PostgreSQL, pgvector, SQLite, Redis, Qdrant, MQTT, Docker, Gitea Actions, Prometheus, Grafana, Tailscale, Claude and MCP.
+
+## Say hi
+
+If you want to talk about agents, control systems or self-hosting, [say hi](https://roycekim.com/contact/).
