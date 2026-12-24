@@ -11,7 +11,7 @@ Hi, I'm Royce. I'm a software engineer who ended up as a forward deployed lead f
 
 ### An agent fleet
 
-I run persistent AI agents and short-lived coding workers on my own machines, and I reach them from Discord and Telegram. Each coding worker gets its own git worktree, and its work goes through review and tests before it lands. [Observatory](https://roycekim.com/projects/observatory.html) is the control plane I built for it (Python and Flask), where I see what each agent is doing and approve the risky stuff. A task that fails its checks gets passed up to a stronger model. There is a [live demo](https://roycekim.com/observatory-demo/) with made-up data.
+I run persistent AI agents and short-lived coding workers on my own machines, and I reach them from Discord and Telegram. Each coding worker gets its own git worktree, and its work goes through review and tests before it lands. [Observatory](https://roycekim.com/projects/observatory.html) is the control plane I built for it (Python and Flask, with a UI based on [Paperclip](https://github.com/paperclipai/paperclip)), where I see what each agent is doing and approve the risky stuff. A task that fails its checks gets passed up to a stronger model. There is a [live demo](https://roycekim.com/observatory-demo/) with made-up data.
 
 ### Engram
 
@@ -19,7 +19,7 @@ I run persistent AI agents and short-lived coding workers on my own machines, an
 
 ### A job board with an MCP server
 
-My [job board](https://roycekim.com/projects/job-board.html) writes a tailored résumé for each posting. I built an MCP server on it with eight tools, so an outside AI agent can read the jobs, fetch the résumé and record what happened when it applied.
+My [job board](https://roycekim.com/projects/job-board.html) scores each posting and puts together a tailored résumé for the ones worth applying to. I built an MCP server on it with eight tools, so an outside AI agent can read the jobs, fetch the résumé and record what happened when it applied.
 
 ### Control systems
 
