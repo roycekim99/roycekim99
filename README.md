@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-Hi, I'm Royce. I'm a software engineer who ended up as a forward deployed lead for custom AV. I write the control system, the monitoring and the AI assistant around it, and then I make it work in the client's building.
+Hi, I'm Royce. I'm a software engineer who ended up as a forward deployed lead for custom AV. I build the control system, the monitoring and the AI assistant around it, and then I make it work in the client's building.
 
 ## What I build
 
@@ -23,7 +23,7 @@ My [job board](https://roycekim.com/projects/job-board.html) writes a tailored r
 
 ### Control systems
 
-At Darim Systems I wrote [TCON](https://roycekim.com/projects/tcon.html), which runs the audio, video and cameras of four banquet halls from one place. It's Node.js, SQLite and MQTT with a Next.js dashboard and a Kotlin tablet app, and it talks to the Yamaha DM7 mixer, the video matrix and the RS-485 panels through drivers I wrote for them. I also wrote a Python app that moves three PTZ cameras to stored presets based on which of 25 microphones is live.
+At Darim Systems I built [TCON](https://roycekim.com/projects/tcon.html), which runs the audio, video and cameras of four banquet halls from one place. It's Node.js, SQLite and MQTT with a Next.js dashboard and a Kotlin tablet app, and it talks to the Yamaha DM7 mixer, the video matrix and the RS-485 panels through its own drivers. I also built a Python app that moves three PTZ cameras to stored presets based on which of 25 microphones is live.
 
 ### pylearn
 
