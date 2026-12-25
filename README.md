@@ -29,6 +29,10 @@ At Darim Systems I built [TCON](https://roycekim.com/projects/tcon.html), which 
 
 [pylearn](https://github.com/roycekim99/pylearn) is a Python course you run on your own computer, one small file at a time.
 
+### A tabletop AR game
+
+For my UC Davis capstone, our team built a [multiplayer tabletop augmented reality game](https://github.com/roycekim99/iOS-AR-Project) for iOS. I built the Node.js backend and the iOS client.
+
 ## Writing
 
 - [How to set up a personal CI/CD pipeline using Gitea](https://roycekim.com/case-studies/hosting-my-own-code.html)
